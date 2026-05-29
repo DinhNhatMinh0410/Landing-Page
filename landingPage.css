@@ -1,0 +1,51 @@
+.header {
+  background-color: #ba835b;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.title {
+  color: #ffecde;
+}
+
+.product-list {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.social-icons{
+  display:flex;
+  flex-direction: row;
+  gap:15px;
+}
+
+.social-icons a{
+  width:50px;
+  height:50px;
+  background:#3b2a22;
+  color:white;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  border-radius:50%;
+  text-decoration:none;
+
+  transition:0.3s;
+}
+
+.social-icons a:hover{
+  background:#c89b6d;
+  transform:translateY(-5px);
+}
+
+.footer {
+  background-color: #ba835b;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
